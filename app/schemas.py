@@ -20,5 +20,6 @@ class OrderResponse(BaseModel):
     estimated_prep_seconds: int
     prep_schedule: list[tuple[int, int]]
 
+
 class ErrorResponse(BaseModel):
     detail: str

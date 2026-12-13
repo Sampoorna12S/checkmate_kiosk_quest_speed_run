@@ -6,7 +6,8 @@ a discount and a prep-time estimate. This is a backend-only project.
 ## Run locally (Windows PowerShell, Python 3.10+)
 
 ```powershell
-cd C:\Users\Dell\Sampoorna\Projects\assesment\checkmate
+git clone https://github.com/Sampoorna12S/checkmate_kiosk_quest_speed_run.git
+cd checkmate_kiosk_quest_speed_run
 python -m venv .venv
 .venv\Scripts\python -m pip install -r requirements.txt
 .venv\Scripts\python -m uvicorn app.main:app --reload

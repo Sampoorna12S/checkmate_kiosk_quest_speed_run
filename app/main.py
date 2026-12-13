@@ -4,7 +4,6 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
-
 from app.schemas import OrderRequest, OrderResponse, ErrorResponse
 from app.services.order import UnknownItemError, create_order
 
@@ -38,6 +37,7 @@ def post_order(order: OrderRequest) -> OrderResponse:
 
 
 default_openapi = app.openapi
+
 
 def openapi_without_422() -> dict:
     """Hide FastAPI's automatic 422, since this API returns 400 instead."""
